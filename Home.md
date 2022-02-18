@@ -1,1 +1,1 @@
-Welcome to the PureTec wiki!
+Welcome to the PMA wiki!
