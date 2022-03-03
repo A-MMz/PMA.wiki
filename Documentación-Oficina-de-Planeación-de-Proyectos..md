@@ -12,8 +12,10 @@ Pasión: Pasión por el desarrollo de proyectos, por generar nuevas tecnologías
 
 
 # Nombre e imagen corporativa de la Oficina.
+
 Project Management Apes (PMA)
-![](https://drive.google.com/file/d/1uz6EorYHyOpy4oi_kcIOb-zWVH4Nf8Iv/view?usp=sharing)
+
+![](https://files.catbox.moe/1f0zvc.png)
 
 # Tipo de modelo PMO implementando en la Oficina
 
@@ -48,6 +50,31 @@ Este indicador de planificación muestra el avance real que ha tenido el proyect
 * Suite de Google para la realización de documentos colaborativos.
 * WhatsApp y Discord como medio de comunicación.
 * GitHub como wiki.
+
+## Procesos:
+
+* iniciando
+
+![](https://files.catbox.moe/e1uxjd.png)
+
+* planeacion
+
+![](https://files.catbox.moe/y8jpby.png)
+
+* ejecucion
+
+![](https://files.catbox.moe/s15jrv.png)
+
+* Monitore y control
+
+![](https://files.catbox.moe/zo3nx8.png)
+
+* Cierre
+
+![](https://files.catbox.moe/wrkjs9.png)
+
+
+
 
 
 
