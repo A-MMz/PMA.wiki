@@ -73,6 +73,101 @@ Este indicador de planificación muestra el avance real que ha tenido el proyect
 
 ![](https://files.catbox.moe/wrkjs9.png)
 
+## Registro de errores
+
+![](https://files.catbox.moe/zqrl67.png)
+
+## Registro de riesgos
+
+![](https://files.catbox.moe/389tjg.png)
+
+# Project Charter
+
+## Propósito
+El Tecnológico de Monterrey, en conjunto con el departamento Amazon Connect de la empresa estadounidense Amazon, buscará mejorar el servicio que se le ofrece a los clientes de dicha empresa. Se busca tener acceso a las grabaciones de pantallas de los agentes del servicio al cliente, audio, para poder visualizar el uso que los agentes le dan a las herramientas de Amazon Connect. De esta manera se podrá mejorar el servicio al cliente y se ofrecerá mejores capacitaciones para futuros agentes.
+## Alcance
+### Principales actividades del proyecto
+Diseño y wireframe de la interfaz del sistema de Amazon Connect, manteniendo un diseño con una fácil navegación para el usuario.
+Análisis e implementación del sistema web que permita procesar las grabaciones del agente (pantalla, audio).
+Optimización al guardar archivos para mejorar el procesamiento de los archivos y el guardado de ellos en la base de datos.
+## Entregables
+
+1. Ejecutable del sistema de grabación del sistema del agente de Amazon Connect.
+2. Código fuente del sistema.
+3. Manual de usuario
+4. Manual de instalación y configuración del sistema.
+5. Matriz de pruebas con al menos 90% de los casos de prueba exitosos.
+6. Documentación base (documento de requerimientos, documento de diseño).
+7. Plan de trabajo.
+
+## Costos estimado
+
+![](https://files.catbox.moe/lxxtio.png)
+
+Costo por hora / programador: $200 MXN
+Costo por hora / project manager: $120 MXN
+Costo por hora / UX designer: $106 MXN
+
+## Calendarización
+
+**Tiempo estimado para completar el proyecto: 15 semanas (14/02/2022 - 23/05/2022)**
+
+**Hitos principales**
+
+* Establecer equipos de trabajo 15/02/2022
+
+* Aprobación de Project Charter 28/02/2022
+
+* Plan de proyecto terminado 7/03/2022
+
+* Diseño UX del sistema 8/03/2022
+
+* Inicio del desarrollo de software 14/03/2022
+
+* Recapitulación de avances 11/04/2022
+
+* Desarrollo de software completado con pruebas realizadas 25/05/2022
+
+* Fase de análisis 26/05/2022
+
+**Hitos externos que afectan el proyecto**
+
+Conexión estable con los servidores de AWS 14/03/2022
+
+**Impacto de entrega tardía**
+
+En caso de una entrega tardía del software-proyecto se tendrá que negociar y comentar al socio formador sobre la situación para acordar una nueva fecha.
+
+# Análisis de stakeholders
+
+![](https://files.catbox.moe/ag4o5b.png)
+
+## Cadena de mando
+
+![](https://files.catbox.moe/mc0zk2.png)
+
+## Control de cambios
+27 Febrero 2022: 
+* Actualización de matriz de responsabilidades. Se modificó la herramienta de acuerdo a la retroalimentación recibida.
+* Actualización tipo de modelo de PMO.
+* Asignación de los encargados de los procesos de la PMO.
+* Cambio en definición de valor devengado.
+* Corrección porcentaje de avance.
+
+# Plan de Trabajo (Gantt)
+
+![](https://files.catbox.moe/751tjr.png)
+
+![](https://files.catbox.moe/2jaomk.png)
+
+
+
+
+
+
+
+
+
 
 
 
