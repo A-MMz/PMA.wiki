@@ -161,6 +161,40 @@ La paleta de colores está basada en los colores que Amazon usa para sus página
 
 # Módulo 4. Bases de Datos Avanzadas
 
+Primeramente empezaremos explicando lo que es y para qué funciona una base de datos no relacional o  NoSQL. Son un sistema de almacenamiento de información que se caracteriza por no usar el lenguaje SQL para las consultas salvo para algunas como apoyo. No trabajan con estructuras definidas. Más a fondo, los datos no se almacenan en tablas y la información tampoco en registros o campos.
+Su principal característica es que están pensadas para la gestión de grandes volúmenes de datos. Por otro lado, a diferencia de las bases de datos relacionales no cumple con el estándar ACID de atomicidad, consistencia, aislamiento y durabilidad.
+Algunas de las principales ventajas de una base de datos no relacional son:
+* Son mucho más flexibles a la hora de crear esquemas de información, lo que las convierte en una solución ideal para el almacenamiento y gestión de datos no estructurados o semiestructurados.
+* Garantizan un alto rendimiento, ya que están diseñadas para trabajar con modelos de datos concretos y patrones de acceso específicos
+* Ofrecen una mayor escalabilidad. Pueden soportar mayores volúmenes de datos
+Ya teniendo bien claro para qué nos sirve una base de datos no relacional, en este caso será la mejor opción para aplicar debido a la gran cantidad de datos que obtendremos, no estaremos guardando información pesada como tal, solo tendremos enlaces hacia los videos que estaremos obteniendo conforme se graben las sesiones, así que tendrá un diseño simple la tabla pero será la más óptima para este trabajo, tendremos mayor flexibilidad y escalabilidad horizontal. 
+
+En función de los requerimientos del proyecto asignado a tu equipo deberás realizar el siguiente proceso:
+
+Realizar un esquema de datos identificando primeramente las tablas y sus atributos así como una descripción que incluya: Nombre del atributo, tipo de dato, tamaño del atributo, una descripción de la utilidad del atributo. Reconocer las posibles relaciones entre las tablas identificadas. Incorporar esta información al documento generado en esta etapa.
+
+La tabla a continuación es la planeación de la base de datos relacional y de ahí sacamos la idea de la base de datos no relacional.
+
+![](https://files.catbox.moe/dil9u7.png)
+
+Identificamos 2 tablas que eran totalmente necesarias para nuestra base de datos no relacionales, las cuales osn la tabla de Recording y la de Staff que quedarán como se muestra a continuación:
+
+![](https://files.catbox.moe/ah9mcn.png)
+
+Creamos la tabla de los empleados considerando los siguientes elementos: staff_id: int, cration_date: string, name: string, last_name: string, role: string, active: boolean, email: string.
+Ejemplo de 5 tuplas para la tabla de Staff:
+
+![](https://files.catbox.moe/pegomw.png)
+
+Y por otro lado está la tabla de Recording
+
+![](https://files.catbox.moe/ynqe7g.png)
+
+Para la tabla Recording consideramos los siguientes elementos: video_id: int, agent_id: int, timestamp: string, duration: number, category: string set, tags: string set, notes: list, succesful_outcome: boolean, customer: list, configuration: string set(encryption: boolean, mín duration: int, máx duration: int, resolution: string y share: boolean)
+Ejemplo de 5 tuplas para la tabla recording:
+
+![](https://files.catbox.moe/7796hb.png)
+
 
 # Módulo 5. Calidad del Software
 
