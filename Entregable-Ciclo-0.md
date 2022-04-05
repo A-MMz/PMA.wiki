@@ -33,7 +33,7 @@ En cuanto a las penalizaciones, de ser por una falta injustificada deberá repon
 
 ### Diego Eduardo Rodríguez Guzmán
 
-![](https://files.catbox.moe/bgx6m5.png)
+![](https://files.catbox.moe/h7vk9a.png)
 
 ### Alan Estiel Aguirre Mohar
 
