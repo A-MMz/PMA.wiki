@@ -33,11 +33,19 @@ En cuanto a las penalizaciones, de ser por una falta injustificada deberá repon
 
 ### Diego Eduardo Rodríguez Guzmán
 
+![](https://files.catbox.moe/bgx6m5.png)
+
 ### Alan Estiel Aguirre Mohar
+
+![](https://files.catbox.moe/pd5ek8.png)
 
 ### Iñigo Enrique Zepeda Ceballos 
 
+![](https://files.catbox.moe/puy9ku.png)
+
 ### Alan Alberto Flores Cuevas 
+
+![](https://files.catbox.moe/dwh43n.png)
 
 ### Abraham Márquez Meza
 
@@ -46,6 +54,8 @@ En cuanto a las penalizaciones, de ser por una falta injustificada deberá repon
 # Módulo 2. Diseño y arquitectura
 
 ## Proyecto inicial Spring boot
+
+Link:  https://github.com/AlanFC11/KomorebiPrueba
 
 ## Vista lógica
 
