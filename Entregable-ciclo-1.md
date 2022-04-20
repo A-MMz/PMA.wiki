@@ -1,7 +1,15 @@
 # Módulo 1. Administración Avanzada de Proyectos
 # Módulo 2. Diseño y Arquitectura
+
+[Enviar a ECR de AWS el contenedor docker de backend con el short hash del commit de git.  Dada la estructura inicial de la DB, actualizar los repositorios para transaccionar con la base de datos haciendo consultas, inserción y actualización conectados a la db local.](https://drive.google.com/file/d/19wIP4QAEFM_Pd4ImFkSo8cCS6AsyRDed/view?usp=sharing)
+
 # Módulo 3. Desarrollo Avanzado de Aplicaciones Web
+
+
 # Módulo 4. Bases de Datos Avanzadas
+
+[Favor de entregar un .zip con el proyecto IntelliJ creado para el acceso a la BD desde Java.](https://drive.google.com/file/d/1PWSOz5Gp49j69HxSjhKL_6eFaUwInWvP/view?usp=sharing)
+
 # Módulo 5. Calidad del Software
 ## Timelog
 ### Registrar el timelog de la especificación de los requerimientos y del análisis del reto (entregables realizados en el bloque anterior), utilizando el script C16.
