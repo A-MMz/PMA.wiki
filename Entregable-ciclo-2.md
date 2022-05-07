@@ -18,7 +18,7 @@
 
 [Defectlog](https://docs.google.com/spreadsheets/d/1rxNb5rKoJOYgIuGQqvkoGzUkM0QJo9mU/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
 
-# Checklist
+# Checklist de Verificacion y Validacion
 
 [Checklist](https://docs.google.com/spreadsheets/d/19tGLvhE_Iq1metmZO9WIbArM7hG1fKh0/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
 
