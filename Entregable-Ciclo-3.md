@@ -7,6 +7,6 @@
 
 # Defectlog
 
-[Individual](https://docs.google.com/spreadsheets/d/1kBkL-3pEu8bhFe-rDYneyjVxHSZoVUk1/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
+[Individual](https://docs.google.com/spreadsheets/d/1lIvZc1nuf5xLS4V5Hk3wg3iMENPisVe6/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
 
 [Equipo](https://docs.google.com/spreadsheets/d/1rxNb5rKoJOYgIuGQqvkoGzUkM0QJo9mU/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
