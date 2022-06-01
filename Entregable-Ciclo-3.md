@@ -1,8 +1,7 @@
 # Timelogs
 
-## Individual
 
-[Timelog](https://docs.google.com/spreadsheets/d/1LjXU-5Dmi0ZAQTOE2Bx7ajpQLBtxQYYE/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
+[## Individual](https://docs.google.com/spreadsheets/d/1LjXU-5Dmi0ZAQTOE2Bx7ajpQLBtxQYYE/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
 
 ## Equipo
 
