@@ -17,3 +17,5 @@
 # MedicionesTSP Komorebi
 
 [Colecta equipo Base de Datos](https://docs.google.com/spreadsheets/d/1kWhcQalurLur3cZ9zM1AMvzdXKTNLtUv/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
+
+# Documento de casos de prueba
