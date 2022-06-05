@@ -14,6 +14,6 @@
 # Timelog y Defectlog Sistema
 [Sistema](https://docs.google.com/spreadsheets/d/15SUPWQLW3JCLPOoSWJn2zBGXNkaTg_8sVQr1LfJOChI/edit?usp=sharing)
 
-#MedicionesTSP Komorebi
+# MedicionesTSP Komorebi
 
 [Colecta equipo Base de Datos](https://docs.google.com/spreadsheets/d/1kWhcQalurLur3cZ9zM1AMvzdXKTNLtUv/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
