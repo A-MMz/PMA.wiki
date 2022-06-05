@@ -19,3 +19,7 @@
 [Colecta equipo Base de Datos](https://docs.google.com/spreadsheets/d/1kWhcQalurLur3cZ9zM1AMvzdXKTNLtUv/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
 
 # Documento de casos de prueba
+
+[Casos de Prueba](https://docs.google.com/spreadsheets/d/1ey3MhacHsmUFhXkoul_Lepi-3HAqRjOD/edit?usp=sharing&ouid=103562271245634505235&rtpof=true&sd=true)
+
+[Particiones de Equivalencia Analisis](https://drive.google.com/file/d/1vbeNQkMPc6N-GAJHqCIqJLnBwC3xjAq8/view?usp=sharing)
